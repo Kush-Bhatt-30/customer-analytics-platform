@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Airflow
+airflow/logs/
+airflow/*.db
+
+# Kafka
+kafka-logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data (DO NOT COMMIT DATA)
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Credentials
+*.pem
+*.key
+*.json
